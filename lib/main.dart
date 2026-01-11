@@ -158,6 +158,9 @@ class _SnakeGameState extends State<SnakeGame> {
     });
   }
 
+
+
+
   @override
   void dispose() {
     _timer?.cancel();
