@@ -43,6 +43,8 @@ class _SnakeGameState extends State<SnakeGame> {
   Timer? _timer;
   late Point<int> food;
 
+
+  
   bool running = false;
   bool gameOver = false;
   int score = 0;
